@@ -136,6 +136,11 @@
         <div class="periodical">
           {{ entry.note | strip }}
         </div>
+        {%- if entry.tldr %}
+        <div class="tldr">
+          <span class="tldr-label">TL;DR:</span> {{ entry.tldr }}
+        </div>
+        {%- endif %}
 
           <!-- Links/Buttons -->
           <div class="links">
