@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-:tada: [SPARKE](https://arxiv.org/abs/2506.10173), on scalable prompt-aware diversity and novelty guidance in diffusion models, was accepted at **NeurIPS 2025** ([Project Page](https://mjalali.github.io/SPARKE)).
+:tada: [SPARKE](https://arxiv.org/abs/2506.10173), on scalable prompt-aware diversity and novelty guidance in diffusion models, was accepted at **NeurIPS 2025** ([Project Page](https://mjalali.github.io/SPARKE/)).
