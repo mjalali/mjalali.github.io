@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
--- subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
+meta_description: "Mohammad Jalali (贾默) — MPhil graduate in Computer Science and Engineering at The Chinese University of Hong Kong (CUHK). Research on generative models, diffusion models, LLMs, and diversity evaluation."
 
 profile:
   align: right

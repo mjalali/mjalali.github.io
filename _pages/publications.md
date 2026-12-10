@@ -3,6 +3,7 @@ layout: page
 permalink: /publications/
 title: publications
 description: "*: Equal Contribution"
+meta_description: "Publications by Mohammad Jalali (CUHK) at ICML, NeurIPS, CVPR, ICCV, AISTATS, and ISIT on generative models, diffusion guidance, diversity evaluation, and representation alignment."
 years: [2026, 2025, 2024, 2023]
 nav: true
 nav_order: 1
