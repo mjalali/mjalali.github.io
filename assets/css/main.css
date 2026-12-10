@@ -504,14 +504,14 @@ footer.sticky-bottom {
 }
 
 .collab-callout {
-  color: #006b23;
+  color: #a61c2e;
   font-weight: 700;
   margin-top: 1rem;
   margin-bottom: 1.25rem;
 }
 
 html[data-theme=dark] .collab-callout {
-  color: #2ce0a1;
+  color: #f87171;
 }
 
 @keyframes pubFadeIn {
@@ -708,6 +708,17 @@ html[data-theme=dark] .pub-oval-btn.pub-oval-lead.active .pub-oval-dot {
 }
 .publications ol.bibliography li .title {
   font-weight: bolder;
+}
+.publications ol.bibliography li .tldr {
+  font-size: 0.87rem;
+  line-height: 1.45;
+  margin-top: 0.3rem;
+  margin-bottom: 0.4rem;
+  color: var(--global-text-color-light);
+}
+.publications ol.bibliography li .tldr .tldr-label {
+  font-weight: 600;
+  color: var(--global-theme-color);
 }
 .publications ol.bibliography li .author a:hover {
   border-bottom-style: dotted;
