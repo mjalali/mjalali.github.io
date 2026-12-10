@@ -139,18 +139,288 @@
 
           <article>
             <!-- _pages/publications.md -->
+<div class="pub-oval-bar" role="region" aria-label="Filter publications">
+  <div class="pub-oval-group" role="tablist" aria-label="Filter by topic">
+    <button type="button" class="pub-oval-btn active" data-topic="all" role="tab" aria-selected="true">All</button>
+    <button type="button" class="pub-oval-btn" data-topic="evaluation" role="tab" aria-selected="false">Evaluation &amp; Diversity</button>
+    <button type="button" class="pub-oval-btn" data-topic="guidance" role="tab" aria-selected="false">Guidance &amp; Generation</button>
+    <button type="button" class="pub-oval-btn" data-topic="representations" role="tab" aria-selected="false">Representations</button>
+  </div>
+
+  <button type="button" class="pub-oval-btn pub-oval-lead" id="pub-lead-toggle" role="switch" aria-checked="false">
+    <span class="pub-oval-dot" aria-hidden="true"></span>
+    <span>First / Co-First</span>
+  </button>
+</div>
+
 <div class="publications">
-  <h2 class="year">2024</h2>
-  <ol class="bibliography">
+  <div class="pub-year-group" data-year="2026">
+    <h2 class="year">2026</h2>
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
-      <div class="row">
-        <div class="col-sm-2 abbr"><abbr class="badge">Under Rev.</abbr></div>
+      <div class="row" data-tags="representations">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">ICML 2026</abbr></div>
+<figure>
+
+  <picture>
+    
+    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/koda-480.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/koda-800.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/koda-1400.webp"></source>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/publication_preview/koda.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="koda.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+
+  </picture>
+
+</figure>
+</div>
 
         <!-- Entry bib key -->
-        <div id="Zhang2024finc" class="col-sm-8">
+        <div id="Wu2026koda" class="col-sm-8">
         <!-- Title -->
-        <div class="title">Conditional Vendi Score: An Information-Theoretic Approach to Diversity Evaluation of Prompt-based Generative Models</div>
+        <div class="title">KODA: Contrastive Representation Comparison and Alignment for Vision-Language Foundation Models</div>
+        <!-- Author -->
+        <div class="author">
+        
+
+        Youqi Wu, <em><b>Mohammad Jalali</b></em>, and <a style="text-decoration: none;" href="https://www.cse.cuhk.edu.hk/people/faculty/farzan-farnia/" rel="external nofollow noopener" target="_blank">Farzan Farnia</a>
+</div>
+
+        <!-- Journal/Book title and date -->
+        
+        
+        <div class="periodical">
+          <em>In Proceedings of the 43rd International Conference on Machine Learning (ICML)</em>, 2026
+        </div>
+        <div class="periodical">
+          
+        </div>
+
+          <!-- Links/Buttons -->
+          <div class="links">
+            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2606.04180" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+            <a href="https://arxiv.org/pdf/2606.04180" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
+            <a href="https://github.com/yokiwuuu/KODA" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
+            <a href="https://arxiv.org/abs/2606.04180" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
+          </div>
+          
+          <div class="badges">
+          </div>
+
+          <!-- Hidden abstract block -->
+          <div class="abstract hidden">
+            <p>Vision-language foundation models such as CLIP and SigLIP provide widely used representations for multimodal learning systems. While these models are typically compared through downstream performance, such evaluations often do not explain how their representations differ structurally. In this work, we study this problem through the task of Contrastive Embedding Clustering: identifying sample subsets that are weakly clustered under one representation but strongly clustered under another. We propose \emphKernel Optimization for Discrepancy Analysis (KODA), a kernel-based framework for contrastive representation comparison and alignment. KODA constructs unified multimodal kernels through modality-wise kernel composition and formulates discrepancy discovery as a constrained optimization problem that searches for coherent structures in one representation while suppressing coherence in a reference representation. This yields interpretable discrepancy directions associated with specific sample subsets and modality interactions. To scale KODA to large vision-language datasets, we develop randomized low-dimensional approximations of joint kernels using random projections, including Random Fourier Features for shift-invariant kernels. Empirically, KODA identifies consistent and interpretable discrepancy structures across vision-language representations and provides sample subsets for representation alignment.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Wu2026koda</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Wu, Youqi and Jalali, Mohammad and Farnia, Farzan}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{KODA: Contrastive Representation Comparison and Alignment for Vision-Language Foundation Models}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Proceedings of the 43rd International Conference on Machine Learning (ICML)}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
+          </div>
+        </div>
+      </div>
+</li>
+<li>
+<!-- _layouts/bib.html -->
+      <div class="row" data-tags="first, guidance">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">ICML 2026</abbr></div>
+<figure>
+
+  <picture>
+    
+    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/mmd-guidance-480.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/mmd-guidance-800.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/mmd-guidance-1400.webp"></source>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/publication_preview/mmd-guidance.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="mmd-guidance.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+
+  </picture>
+
+</figure>
+</div>
+
+        <!-- Entry bib key -->
+        <div id="Sani2026mmd" class="col-sm-8">
+        <!-- Title -->
+        <div class="title">MMD Guidance: Training-Free Distribution Adaptation for Diffusion Models via Maximum Mean Discrepancy Guidance</div>
+        <!-- Author -->
+        <div class="author">
+        
+
+        Matina Mahdizadeh Sani*, Nima Jamali*, <em><b>Mohammad Jalali*</b></em>, and
+          <span class="more-authors" title="click to view 1 more author" onclick="
+                var element = $(this);
+                element.attr('title', '');
+                var more_authors_text = element.text() == '1 more author' ? 'Farzan Farnia' : '1 more author';
+                var cursorPosition = 0;
+                var textAdder = setInterval(function(){
+                  element.text(more_authors_text.substring(0, cursorPosition + 1));
+                  if (++cursorPosition == more_authors_text.length){
+                    clearInterval(textAdder);
+                  }
+              }, '10');
+              ">1 more author</span>
+</div>
+
+        <!-- Journal/Book title and date -->
+        
+        
+        <div class="periodical">
+          <em>In Proceedings of the 43rd International Conference on Machine Learning (ICML)</em>, 2026
+        </div>
+        <div class="periodical">
+          
+        </div>
+
+          <!-- Links/Buttons -->
+          <div class="links">
+            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2601.08379" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+            <a href="https://arxiv.org/pdf/2601.08379" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
+            <a href="https://github.com/matinamehdizadeh/MMD-Guidance" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
+            <a href="https://icml.cc/virtual/2026/poster/63518" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
+          </div>
+          
+          <div class="badges">
+          </div>
+
+          <!-- Hidden abstract block -->
+          <div class="abstract hidden">
+            <p>Pre-trained diffusion models have emerged as powerful generative priors for both unconditional and conditional sample generation, yet their outputs often deviate from the characteristics of user-specific target data. Such mismatches are especially problematic in domain adaptation tasks, where only a few reference examples are available and retraining the diffusion model is infeasible. Existing inference-time guidance methods can adjust sampling trajectories, but they typically optimize surrogate objectives such as classifier likelihoods rather than directly aligning with the target distribution. We propose \emphMMD Guidance, a training-free mechanism that augments the reverse diffusion process with gradients of the \emphMaximum Mean Discrepancy (MMD) between generated samples and a reference dataset. MMD provides reliable distributional estimates from limited data, exhibits low variance in practice, and is efficiently differentiable, which makes it particularly well-suited for the guidance task. Our framework naturally extends to prompt-aware adaptation in conditional generation models via product kernels. Also, it can be applied with computational efficiency in latent diffusion models (LDMs), since guidance is applied in the latent space of the LDM. Experiments on synthetic and real-world benchmarks demonstrate that MMD Guidance can achieve distributional alignment while preserving sample fidelity.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Sani2026mmd</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Sani*, Matina Mahdizadeh and Jamali*, Nima and Jalali*, Mohammad and Farnia, Farzan}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{MMD Guidance: Training-Free Distribution Adaptation for Diffusion Models via Maximum Mean Discrepancy Guidance}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Proceedings of the 43rd International Conference on Machine Learning (ICML)}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
+          </div>
+        </div>
+      </div>
+</li>
+<li>
+<!-- _layouts/bib.html -->
+      <div class="row" data-tags="first">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">ISIT 2026</abbr></div>
+<figure>
+
+  <picture>
+    
+    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/channel-fragility-480.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/channel-fragility-800.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/channel-fragility-1400.webp"></source>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/publication_preview/channel-fragility.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="channel-fragility.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+
+  </picture>
+
+</figure>
+</div>
+
+        <!-- Entry bib key -->
+        <div id="Lei2026fragility" class="col-sm-8">
+        <!-- Title -->
+        <div class="title">On the Fragility of AI-Based Channel Decoders under Small Channel Perturbations</div>
+        <!-- Author -->
+        <div class="author">
+        
+
+        Haoyu Lei*, <em><b>Mohammad Jalali*</b></em>, Chin Wa Lau, and
+          <span class="more-authors" title="click to view 1 more author" onclick="
+                var element = $(this);
+                element.attr('title', '');
+                var more_authors_text = element.text() == '1 more author' ? 'Farzan Farnia' : '1 more author';
+                var cursorPosition = 0;
+                var textAdder = setInterval(function(){
+                  element.text(more_authors_text.substring(0, cursorPosition + 1));
+                  if (++cursorPosition == more_authors_text.length){
+                    clearInterval(textAdder);
+                  }
+              }, '10');
+              ">1 more author</span>
+</div>
+
+        <!-- Journal/Book title and date -->
+        
+        
+        <div class="periodical">
+          <em>In IEEE International Symposium on Information Theory (ISIT)</em>, 2026
+        </div>
+        <div class="periodical">
+          
+        </div>
+
+          <!-- Links/Buttons -->
+          <div class="links">
+            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2602.01582" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+            <a href="https://arxiv.org/pdf/2602.01582" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
+            <a href="https://arxiv.org/abs/2602.01582" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
+          </div>
+          
+          <div class="badges">
+          </div>
+
+          <!-- Hidden abstract block -->
+          <div class="abstract hidden">
+            <p>Recent advances in deep learning have led to AI-based error correction decoders that report empirical performance improvements over traditional belief-propagation (BP) decoding on AWGN channels. While such gains are promising, a fundamental question remains: where do these improvements come from, and what cost is paid to achieve them? In this work, we study this question through the lens of robustness to distributional shifts at the channel output. We evaluate both input-dependent adversarial perturbations (FGM and projected gradient methods under ℓ₂ constraints) and universal adversarial perturbations that apply a single norm-bounded shift to all received vectors. Our results show that recent AI decoders, including ECCT and CrossMPT, could suffer significant performance degradation under such perturbations, despite superior nominal performance under i.i.d. AWGN. Moreover, adversarial perturbations transfer relatively strongly between AI decoders but weakly to BP-based decoders, and universal perturbations are substantially more harmful than random perturbations of equal norm. These numerical findings suggest a potential robustness cost and higher sensitivity to channel distribution underlying recent AI decoding gains.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Lei2026fragility</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Lei*, Haoyu and Jalali*, Mohammad and Lau, Chin Wa and Farnia, Farzan}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{IEEE International Symposium on Information Theory (ISIT)}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
+          </div>
+        </div>
+      </div>
+</li>
+<li>
+<!-- _layouts/bib.html -->
+      <div class="row" data-tags="first, evaluation">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">AISTATS 2026</abbr></div>
+<figure>
+
+  <picture>
+    
+    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/conditional-vendi-480.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/conditional-vendi-800.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/conditional-vendi-1400.webp"></source>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/publication_preview/conditional-vendi.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="conditional-vendi.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+
+  </picture>
+
+</figure>
+</div>
+
+        <!-- Entry bib key -->
+        <div id="Jalali2026conditional" class="col-sm-8">
+        <!-- Title -->
+        <div class="title">Conditional Vendi Score: Prompt-Aware Diversity Evaluation for Generative AI Models and LLMs</div>
         <!-- Author -->
         <div class="author">
         
@@ -174,7 +444,7 @@
         
         
         <div class="periodical">
-          <em>Under Review</em>, 2024
+          <em>In Proceedings of the 29th International Conference on Artificial Intelligence and Statistics (AISTATS)</em>, 2026
         </div>
         <div class="periodical">
           
@@ -183,27 +453,523 @@
           <!-- Links/Buttons -->
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2411.02817" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
             <a href="https://arxiv.org/pdf/2411.02817" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
             <a href="https://github.com/mjalali/conditional-vendi" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
             <a href="https://arxiv.org/abs/2411.02817" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
           </div>
           
           <div class="badges">
-            <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right"></span>
-              <span class="__dimensions_badge_embed__" data-pmid="" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 6px;"></span>
           </div>
 
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
-            <p>Text-conditioned generation models are commonly evaluated based on the quality of the generated data and its alignment with the input text prompt. On the other hand, several applications of prompt-based generative models require sufficient diversity in the generated data to ensure the models’ capability of generating image and video samples possessing a variety of features. However, most existing diversity metrics are designed for unconditional generative models, and thus cannot distinguish the diversity arising from variations in text prompts and that contributed by the generative model itself. In this work, our goal is to quantify the prompt-induced and model-induced diversity in samples generated by prompt-based models. We propose an information-theoretic approach for internal diversity quantification, where we decompose the kernel-based entropy H(X) of the generated data X into the sum of the conditional entropy H(X|T), given text variable T, and the mutual information I(X;T) between the text and data variables. We introduce the \emphConditional-Vendi score based on H(X|T) to quantify the internal diversity of the model and the \emphInformation-Vendi score based on I(X;T) to measure the statistical relevance between the generated data and text prompts. We provide theoretical results to statistically interpret these scores and relate them to the unconditional Vendi score. We conduct several numerical experiments to show the correlation between the Conditional-Vendi score and the internal diversity of text-conditioned generative models.</p>
+            <p>Generative models guided by text prompts are widely evaluated for fidelity and prompt alignment, yet their ability to produce diverse outputs remains underexplored. Existing diversity metrics such as Vendi and RKE, which are based on the von Neumann and Rényi entropies of kernel matrices, were developed for unconditional models and cannot distinguish prompt-induced from model-induced variability. We address this gap by introducing \emphConditional-Vendi and \emphConditional-RKE, diversity measures derived from the conditional entropy of positive semidefinite matrices. These scores isolate model-induced diversity in prompt-guided generation, with Conditional-RKE enjoying an O(1/√n) convergence rate. For Conditional-Vendi, we introduce a truncated-spectrum approximation that yields scalable and consistent estimates. Experiments on text-to-image, image-captioning, and LLM tasks show that the conditional scores recover ground-truth diversity orderings and can also guide diffusion models toward more diverse samples.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Jalali2026conditional</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Jalali, Mohammad and Ospanov, Azim and Gohari, Amin and Farnia, Farzan}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Conditional Vendi Score: Prompt-Aware Diversity Evaluation for Generative AI Models and LLMs}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Proceedings of the 29th International Conference on Artificial Intelligence and Statistics (AISTATS)}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
           </div>
         </div>
       </div>
 </li>
 <li>
 <!-- _layouts/bib.html -->
-      <div class="row">
-        <div class="col-sm-2 abbr"><abbr class="badge">NeurIPS 2024</abbr></div>
+      <div class="row" data-tags="evaluation">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">ICMLW 2026</abbr></div>
+<figure>
+
+  <picture>
+    
+    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/promptsplit-480.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/promptsplit-800.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/promptsplit-1400.webp"></source>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/publication_preview/promptsplit.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="promptsplit.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+
+  </picture>
+
+</figure>
+</div>
+
+        <!-- Entry bib key -->
+        <div id="Lotfian2026promptsplit" class="col-sm-8">
+        <!-- Title -->
+        <div class="title">PromptSplit: Revealing Prompt-Level Disagreement in Generative Models</div>
+        <!-- Author -->
+        <div class="author">
+        
+
+        Mehdi Lotfian, <em><b>Mohammad Jalali</b></em>, and <a style="text-decoration: none;" href="https://www.cse.cuhk.edu.hk/people/faculty/farzan-farnia/" rel="external nofollow noopener" target="_blank">Farzan Farnia</a>
+</div>
+
+        <!-- Journal/Book title and date -->
+        
+        
+        <div class="periodical">
+          <em>In ICML 2026 Workshop on Combining Theory and Benchmarks (CTB@ICML)</em>, 2026
+        </div>
+        <div class="periodical">
+          
+        </div>
+
+          <!-- Links/Buttons -->
+          <div class="links">
+            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2602.04009" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+            <a href="https://arxiv.org/pdf/2602.04009" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
+            <a href="https://github.com/MehdiLotfian/PromptSplit" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
+            <a href="https://arxiv.org/abs/2602.04009" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
+          </div>
+          
+          <div class="badges">
+          </div>
+
+          <!-- Hidden abstract block -->
+          <div class="abstract hidden">
+            <p>Prompt-guided generative AI models have rapidly expanded across vision and language domains, producing realistic and diverse outputs from textual inputs. The growing variety of such models, trained with different data and architectures, calls for principled methods to identify which types of prompts lead to distinct model behaviors. In this work, we propose PromptSplit, a kernel-based framework for detecting and analyzing prompt-dependent disagreement between generative models. For each compared model pair, PromptSplit constructs a joint prompt-output representation by forming tensor-product embeddings of the prompt and image (or text) features, and then computes the corresponding kernel covariance matrix. We utilize the eigenspace of the weighted difference between these matrices to identify the main directions of behavioral difference across prompts. To ensure scalability, we employ a random-projection approximation that reduces computational complexity to O(nr² + r³) for projection dimension r. We further provide a theoretical analysis showing that this approximation yields an eigenstructure estimate whose expected deviation from the full-dimensional result is bounded by O(1/r²). Experiments across text-to-image, text-to-text, and image-captioning settings demonstrate that PromptSplit accurately detects ground-truth behavioral differences and isolates the prompts responsible, offering an interpretable tool for detecting where generative models disagree.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Lotfian2026promptsplit</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Lotfian, Mehdi and Jalali, Mohammad and Farnia, Farzan}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{PromptSplit: Revealing Prompt-Level Disagreement in Generative Models}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{ICML 2026 Workshop on Combining Theory and Benchmarks (CTB@ICML)}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
+          </div>
+        </div>
+      </div>
+</li>
+<li>
+<!-- _layouts/bib.html -->
+      <div class="row" data-tags="first, evaluation">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">ICLRW 2026</abbr></div>
+<figure>
+
+  <picture>
+    
+    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/diversity-bias-480.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/diversity-bias-800.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/diversity-bias-1400.webp"></source>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/publication_preview/diversity-bias.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="diversity-bias.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+
+  </picture>
+
+</figure>
+</div>
+
+        <!-- Entry bib key -->
+        <div id="Farnia2026diversitybias" class="col-sm-8">
+        <!-- Title -->
+        <div class="title">Exposing Diversity Bias in Deep Generative Models: Statistical Origins and Correction of Diversity Error</div>
+        <!-- Author -->
+        <div class="author">
+        
+
+        <a style="text-decoration: none;" href="https://www.cse.cuhk.edu.hk/people/faculty/farzan-farnia/" rel="external nofollow noopener" target="_blank">Farzan Farnia*</a>, <em><b>Mohammad Jalali*</b></em>, and Azim Ospanov*</div>
+
+        <!-- Journal/Book title and date -->
+        
+        
+        <div class="periodical">
+          <em>In ICLR 2026 Workshop on Deep Generative Model in Machine Learning: Theory, Principle and Efficacy (DeLTa@ICLR)</em>, 2026
+        </div>
+        <div class="periodical">
+          
+        </div>
+
+          <!-- Links/Buttons -->
+          <div class="links">
+            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2602.14682" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+            <a href="https://arxiv.org/pdf/2602.14682" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
+            <a href="https://arxiv.org/abs/2602.14682" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
+          </div>
+          
+          <div class="badges">
+          </div>
+
+          <!-- Hidden abstract block -->
+          <div class="abstract hidden">
+            <p>Deep generative models have achieved great success in producing high-quality samples, making them a central tool across machine learning applications. Beyond sample quality, an important yet less systematically studied question is whether trained generative models faithfully capture the diversity of the underlying data distribution. In this work, we address this question by directly comparing the diversity of samples generated by state-of-the-art models with that of test samples drawn from the target data distribution, using recently proposed reference-free entropy-based diversity scores, Vendi and RKE. Across multiple benchmark datasets, we find that test data consistently attains substantially higher Vendi and RKE diversity scores than the generated samples, suggesting a systematic downward diversity bias in modern generative models. To understand the origin of this bias, we analyze the finite-sample behavior of entropy-based diversity scores and show that their expected values increase with sample size, implying that diversity estimated from finite training sets could inherently underestimate the diversity of the true distribution. As a result, optimizing the generators to minimize divergence to empirical data distributions would induce a loss of diversity. Finally, we discuss potential diversity-aware regularization and guidance strategies based on Vendi and RKE as principled directions for mitigating this bias, and provide empirical evidence suggesting their potential to improve the results.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Farnia2026diversitybias</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Farnia*, Farzan and Jalali*, Mohammad and Ospanov*, Azim}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Exposing Diversity Bias in Deep Generative Models: Statistical Origins and Correction of Diversity Error}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{ICLR 2026 Workshop on Deep Generative Model in Machine Learning: Theory, Principle and Efficacy (DeLTa@ICLR)}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
+          </div>
+        </div>
+      </div>
+</li>
+</ol>
+  </div>
+
+  <div class="pub-year-group" data-year="2025">
+    <h2 class="year">2025</h2>
+    <ol class="bibliography">
+<li>
+<!-- _layouts/bib.html -->
+      <div class="row" data-tags="first, guidance">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">NeurIPS 2025</abbr></div>
+<figure>
+
+  <picture>
+    
+    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/sparke-480.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/sparke-800.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/sparke-1400.webp"></source>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/publication_preview/sparke.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="sparke.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+
+  </picture>
+
+</figure>
+</div>
+
+        <!-- Entry bib key -->
+        <div id="Jalali2025sparke" class="col-sm-8">
+        <!-- Title -->
+        <div class="title">SPARKE: Scalable Prompt-Aware Diversity and Novelty Guidance in Diffusion Models via RKE Score</div>
+        <!-- Author -->
+        <div class="author">
+        
+
+        <em><b>Mohammad Jalali</b></em>, Haoyu Lei, <a style="text-decoration: none;" href="https://www.ie.cuhk.edu.hk/faculty/gohari-amin/" rel="external nofollow noopener" target="_blank">Amin Gohari</a>, and
+          <span class="more-authors" title="click to view 1 more author" onclick="
+                var element = $(this);
+                element.attr('title', '');
+                var more_authors_text = element.text() == '1 more author' ? 'Farzan Farnia' : '1 more author';
+                var cursorPosition = 0;
+                var textAdder = setInterval(function(){
+                  element.text(more_authors_text.substring(0, cursorPosition + 1));
+                  if (++cursorPosition == more_authors_text.length){
+                    clearInterval(textAdder);
+                  }
+              }, '10');
+              ">1 more author</span>
+</div>
+
+        <!-- Journal/Book title and date -->
+        
+        
+        <div class="periodical">
+          <em>In 39th Conference on Neural Information Processing Systems (NeurIPS)</em>, 2025
+        </div>
+        <div class="periodical">
+          
+        </div>
+
+          <!-- Links/Buttons -->
+          <div class="links">
+            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2506.10173" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+            <a href="https://arxiv.org/pdf/2506.10173" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
+            <a href="https://github.com/mjalali/sparke-guidance" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
+            <a href="https://mjalali.github.io/SPARKE" class="btn btn-sm z-depth-0" role="button">Website</a>
+            <a href="https://arxiv.org/abs/2506.10173" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
+          </div>
+          
+          <div class="badges">
+          </div>
+
+          <!-- Hidden abstract block -->
+          <div class="abstract hidden">
+            <p>Diffusion models have demonstrated remarkable success in high-fidelity image synthesis and prompt-guided generative modeling. However, ensuring adequate diversity in generated samples of prompt-guided diffusion models remains a challenge, particularly when the prompts span a broad semantic spectrum and the diversity of generated data needs to be evaluated in a prompt-aware fashion across semantically similar prompts. Recent methods have introduced guidance via diversity measures to encourage more varied generations. In this work, we extend the diversity measure-based approaches by proposing the Scalable Prompt-Aware Rényi Kernel Entropy Diversity Guidance (SPARKE) method for prompt-aware diversity guidance. SPARKE utilizes conditional entropy for diversity guidance, which dynamically conditions diversity measurement on similar prompts and enables prompt-aware diversity control. While the entropy-based guidance approach enhances prompt-aware diversity, its reliance on the matrix-based entropy scores poses computational challenges in large-scale generation settings. To address this, we focus on the special case of Conditional latent RKE Score Guidance, reducing entropy computation and gradient-based optimization complexity from the O(n³) of general entropy measures to O(n). The reduced computational complexity allows for diversity-guided sampling over potentially thousands of generation rounds on different prompts. We numerically test the SPARKE method on several text-to-image diffusion models, demonstrating that the proposed method improves the prompt-aware diversity of the generated data without incurring significant computational costs.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Jalali2025sparke</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Jalali, Mohammad and Lei, Haoyu and Gohari, Amin and Farnia, Farzan}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{SPARKE: Scalable Prompt-Aware Diversity and Novelty Guidance in Diffusion Models via RKE Score}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{39th Conference on Neural Information Processing Systems (NeurIPS)}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
+          </div>
+        </div>
+      </div>
+</li>
+<li>
+<!-- _layouts/bib.html -->
+      <div class="row" data-tags="evaluation">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">ICCV 2025</abbr></div>
+<figure>
+
+  <picture>
+    
+    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/scendi-480.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/scendi-800.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/scendi-1400.webp"></source>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/publication_preview/scendi.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="scendi.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+
+  </picture>
+
+</figure>
+</div>
+
+        <!-- Entry bib key -->
+        <div id="Ospanov2025scendi" class="col-sm-8">
+        <!-- Title -->
+        <div class="title">Scendi Score: Prompt-Aware Diversity Evaluation via Schur Complement of CLIP Embeddings</div>
+        <!-- Author -->
+        <div class="author">
+        
+
+        Azim Ospanov, <em><b>Mohammad Jalali</b></em>, and <a style="text-decoration: none;" href="https://www.cse.cuhk.edu.hk/people/faculty/farzan-farnia/" rel="external nofollow noopener" target="_blank">Farzan Farnia</a>
+</div>
+
+        <!-- Journal/Book title and date -->
+        
+        
+        <div class="periodical">
+          <em>In Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)</em>, 2025
+        </div>
+        <div class="periodical">
+          Highlight
+        </div>
+
+          <!-- Links/Buttons -->
+          <div class="links">
+            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2412.18645" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+            <a href="https://arxiv.org/pdf/2412.18645" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
+            <a href="https://github.com/aziksh-ospanov/scendi-score" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
+            <a href="https://aziksh-ospanov.github.io/Scendi/" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Website</a>
+            <a href="https://arxiv.org/abs/2412.18645" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
+          </div>
+          
+          <div class="badges">
+          </div>
+
+          <!-- Hidden abstract block -->
+          <div class="abstract hidden">
+            <p>The use of CLIP embeddings to assess the fidelity of samples produced by text-to-image generative models has been extensively explored in the literature. While the widely adopted CLIPScore, derived from the cosine similarity of text and image embeddings, effectively measures the alignment of a generated image, it does not quantify the diversity of images generated by a text-to-image model. In this work, we extend the application of CLIP embeddings to quantify and interpret the intrinsic diversity of text-to-image models, which are responsible for generating diverse images from similar text prompts, which we refer to as prompt-aware diversity. To achieve this, we propose a decomposition of the CLIP-based kernel covariance matrix of image data into text-based and non-text-based components. Using the Schur complement of the joint image-text kernel covariance matrix, we perform this decomposition and define the matrix-based entropy of the decomposed component as the Schur Complement ENtropy DIversity (Scendi) score, as a measure of the prompt-aware diversity for prompt-guided generative models. Additionally, we discuss the application of the Schur complement-based decomposition to nullify the influence of a given prompt on the CLIP embedding of an image, enabling focus or defocus of the embedded vectors on specific objects. We present several numerical results that apply our proposed Scendi score to evaluate text-to-image and LLM (text-to-text) models. Our numerical results indicate the success of the Scendi score in capturing the intrinsic diversity of prompt-guided generative models.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Ospanov2025scendi</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Ospanov, Azim and Jalali, Mohammad and Farnia, Farzan}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Scendi Score: Prompt-Aware Diversity Evaluation via Schur Complement of CLIP Embeddings}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)}</span><span class="p">,</span>
+  <span class="na">note</span> <span class="p">=</span> <span class="s">{Highlight}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
+          </div>
+        </div>
+      </div>
+</li>
+<li>
+<!-- _layouts/bib.html -->
+      <div class="row" data-tags="first, representations">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">ICML 2025</abbr></div>
+<figure>
+
+  <picture>
+    
+    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/spec-480.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/spec-800.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/spec-1400.webp"></source>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/publication_preview/spec.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="spec.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+
+  </picture>
+
+</figure>
+</div>
+
+        <!-- Entry bib key -->
+        <div id="Jalali2025spec" class="col-sm-8">
+        <!-- Title -->
+        <div class="title">Towards an Explainable Comparison and Alignment of Feature Embeddings</div>
+        <!-- Author -->
+        <div class="author">
+        
+
+        <em><b>Mohammad Jalali</b></em>, Bahar Dibaei Nia, and <a style="text-decoration: none;" href="https://www.cse.cuhk.edu.hk/people/faculty/farzan-farnia/" rel="external nofollow noopener" target="_blank">Farzan Farnia</a>
+</div>
+
+        <!-- Journal/Book title and date -->
+        
+        
+        <div class="periodical">
+          <em>In Proceedings of the 42nd International Conference on Machine Learning (ICML)</em>, 2025
+        </div>
+        <div class="periodical">
+          
+        </div>
+
+          <!-- Links/Buttons -->
+          <div class="links">
+            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2506.06231" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+            <a href="https://arxiv.org/pdf/2506.06231" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
+            <a href="https://github.com/mjalali/embedding-comparison" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
+            <a href="https://mjalali.github.io/SPEC/" class="btn btn-sm z-depth-0" role="button">Website</a>
+            <a href="https://proceedings.mlr.press/v267/jalali25a.html" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
+          </div>
+          
+          <div class="badges">
+          </div>
+
+          <!-- Hidden abstract block -->
+          <div class="abstract hidden">
+            <p>While several feature embedding models have been developed in the literature, comparisons of these embeddings have largely focused on their numerical performance in classification-related downstream applications. However, an interpretable comparison of different embeddings requires identifying and analyzing mismatches between sample groups clustered within the embedding spaces. In this work, we propose the \emphSpectral Pairwise Embedding Comparison (SPEC) framework to compare embeddings and identify their differences in clustering a reference dataset. Our approach examines the kernel matrices derived from two embeddings and leverages the eigendecomposition of the difference kernel matrix to detect sample clusters that are captured differently by the two embeddings. We present a scalable implementation of this kernel-based approach, with computational complexity that grows linearly with the sample size. Furthermore, we introduce an optimization problem using this framework to align two embeddings, ensuring that clusters identified in one embedding are also captured in the other model. We provide numerical results demonstrating the SPEC’s application to compare and align embeddings on large-scale datasets such as ImageNet and MS-COCO.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Jalali2025spec</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Jalali, Mohammad and Nia, Bahar Dibaei and Farnia, Farzan}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Towards an Explainable Comparison and Alignment of Feature Embeddings}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Proceedings of the 42nd International Conference on Machine Learning (ICML)}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
+          </div>
+        </div>
+      </div>
+</li>
+<li>
+<!-- _layouts/bib.html -->
+      <div class="row" data-tags="evaluation">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">CVPR 2025</abbr></div>
+<figure>
+
+  <picture>
+    
+    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/finc-480.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/finc-800.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/finc-1400.webp"></source>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/publication_preview/finc.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="finc.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+
+  </picture>
+
+</figure>
+</div>
+
+        <!-- Entry bib key -->
+        <div id="Zhang2025finc" class="col-sm-8">
+        <!-- Title -->
+        <div class="title">Unveiling Differences in Generative Models: A Scalable Differential Clustering Approach</div>
+        <!-- Author -->
+        <div class="author">
+        
+
+        Jingwei Zhang, <em><b>Mohammad Jalali</b></em>, <a style="text-decoration: none;" href="https://www.ie.cuhk.edu.hk/people/ctli.shtml" rel="external nofollow noopener" target="_blank">Cheuk Ting Li</a>, and
+          <span class="more-authors" title="click to view 1 more author" onclick="
+                var element = $(this);
+                element.attr('title', '');
+                var more_authors_text = element.text() == '1 more author' ? 'Farzan Farnia' : '1 more author';
+                var cursorPosition = 0;
+                var textAdder = setInterval(function(){
+                  element.text(more_authors_text.substring(0, cursorPosition + 1));
+                  if (++cursorPosition == more_authors_text.length){
+                    clearInterval(textAdder);
+                  }
+              }, '10');
+              ">1 more author</span>
+</div>
+
+        <!-- Journal/Book title and date -->
+        
+        
+        <div class="periodical">
+          <em>In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</em>, 2025
+        </div>
+        <div class="periodical">
+          Highlight
+        </div>
+
+          <!-- Links/Buttons -->
+          <div class="links">
+            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+            <a href="http://arxiv.org/abs/2405.02700" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
+            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+            <a href="https://arxiv.org/pdf/2405.02700" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
+            <a href="https://github.com/buyeah1109/FINC" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a>
+            <a href="https://arxiv.org/abs/2405.02700" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
+          </div>
+          
+          <div class="badges">
+          </div>
+
+          <!-- Hidden abstract block -->
+          <div class="abstract hidden">
+            <p>A fine-grained comparison of generative models requires the identification of sample types generated differently by each of the involved models. While quantitative scores have been proposed in the literature to rank different generative models, score-based evaluation and ranking do not reveal the nuanced differences between the generative models in producing different sample types. In this work, we propose solving a differential clustering problem to detect sample types generated differently by two generative models. To solve the differential clustering problem, we develop a spectral method called Fourier-based Identification of Novel Clusters (FINC) to identify modes produced by a generative model with a higher frequency in comparison to a reference distribution. FINC provides a scalable algorithm based on random Fourier features to estimate the eigenspace of kernel covariance matrices of two generative models and utilize the principal eigendirections to detect the sample types present more dominantly in each model. We demonstrate the application of the FINC method to large-scale computer vision datasets and generative modeling frameworks. Our numerical results suggest the scalability of the developed Fourier-based method in highlighting the sample types produced with different frequencies by generative models.</p>
+          </div>
+<!-- Hidden bibtex block -->
+          <div class="bibtex hidden">
+            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Zhang2025finc</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Zhang, Jingwei and Jalali, Mohammad and Li, Cheuk Ting and Farnia, Farzan}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Unveiling Differences in Generative Models: A Scalable Differential Clustering Approach}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}</span><span class="p">,</span>
+  <span class="na">note</span> <span class="p">=</span> <span class="s">{Highlight}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure>
+          </div>
+        </div>
+      </div>
+</li>
+</ol>
+  </div>
+
+  <div class="pub-year-group" data-year="2024">
+    <h2 class="year">2024</h2>
+    <ol class="bibliography"><li>
+<!-- _layouts/bib.html -->
+      <div class="row" data-tags="evaluation">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">NeurIPS 2024</abbr></div>
+<figure>
+
+  <picture>
+    
+    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/fkea-480.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/fkea-800.webp"></source>
+    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/fkea-1400.webp"></source>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/publication_preview/fkea.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="fkea.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+
+  </picture>
+
+</figure>
+</div>
 
         <!-- Entry bib key -->
         <div id="Ospanov2024FKEA" class="col-sm-8">
@@ -247,8 +1013,6 @@
           </div>
           
           <div class="badges">
-            <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right"></span>
-              <span class="__dimensions_badge_embed__" data-pmid="" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 6px;"></span>
           </div>
 
           <!-- Hidden abstract block -->
@@ -257,115 +1021,17 @@
           </div>
         </div>
       </div>
-</li>
+</li></ol>
+  </div>
+
+  <div class="pub-year-group" data-year="2023">
+    <h2 class="year">2023</h2>
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
-      <div class="row">
-        <div class="col-sm-2 abbr"><abbr class="badge">Under Rev.</abbr></div>
-
-        <!-- Entry bib key -->
-        <div id="Zhang2024find" class="col-sm-8">
-        <!-- Title -->
-        <div class="title">Identification of Novel Modes in Generative Models via Fourier-based Differential Clustering</div>
-        <!-- Author -->
-        <div class="author">
-        
-
-        Jingwei Zhang, <em><b>Mohammad Jalali</b></em>, <a style="text-decoration: none;" href="https://www.ie.cuhk.edu.hk/people/ctli.shtml" rel="external nofollow noopener" target="_blank">Cheuk Ting Li</a>, and
-          <span class="more-authors" title="click to view 1 more author" onclick="
-                var element = $(this);
-                element.attr('title', '');
-                var more_authors_text = element.text() == '1 more author' ? 'Farzan Farnia' : '1 more author';
-                var cursorPosition = 0;
-                var textAdder = setInterval(function(){
-                  element.text(more_authors_text.substring(0, cursorPosition + 1));
-                  if (++cursorPosition == more_authors_text.length){
-                    clearInterval(textAdder);
-                  }
-              }, '10');
-              ">1 more author</span>
-</div>
-
-        <!-- Journal/Book title and date -->
-        
-        
-        <div class="periodical">
-          <em>Under Review</em>, 2024
-        </div>
-        <div class="periodical">
-          
-        </div>
-
-          <!-- Links/Buttons -->
-          <div class="links">
-            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
-            <a href="https://arxiv.org/pdf/2405.02700" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
-            <a href="https://arxiv.org/abs/2405.02700" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
-          </div>
-          
-          <div class="badges">
-            <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right"></span>
-              <span class="__dimensions_badge_embed__" data-pmid="" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 6px;"></span>
-          </div>
-
-          <!-- Hidden abstract block -->
-          <div class="abstract hidden">
-            <p>An interpretable comparison of generative models requires the identification of sample types produced more frequently by each of the involved models. While several quantitative scores have been proposed in the literature to rank different generative models, such score-based evaluations do not reveal the nuanced differences between the generative models in capturing various sample types. In this work, we propose a method to identify modes produced by a generative model with a higher frequency in comparison to a reference distribution. FINC provides a scalable stochastic algorithm based on random Fourier features to estimate the eigenspace of kernel covariance matrices of two generative models and utilize the principal eigendirections to detect the sample types present more dominantly in each model. We demonstrate the application of the FINC method to standard computer vision datasets and generative model frameworks. Our numerical results suggest the scalability and efficiency of the developed Fourier-based method in highlighting the sample types captured with different frequencies by widely-used generative models.</p>
-          </div>
-        </div>
-      </div>
-</li>
-<li>
-<!-- _layouts/bib.html -->
-      <div class="row">
-        <div class="col-sm-2 abbr"><abbr class="badge">Under Rev.</abbr></div>
-
-        <!-- Entry bib key -->
-        <div id="Jalali2024rank" class="col-sm-8">
-        <!-- Title -->
-        <div class="title">Maximizing Rank Agreement Under Noisy Comparisons</div>
-        <!-- Author -->
-        <div class="author">
-        
-
-        <em><b>Mohammad Jalali</b></em>, and <a style="text-decoration: none;" href="https://scholar.google.com/citations?user=XlVBJpEAAAAJ&amp;hl=en" rel="external nofollow noopener" target="_blank">Ramin Javadi</a>
-</div>
-
-        <!-- Journal/Book title and date -->
-        
-        
-        <div class="periodical">
-          <em>Under Review</em>, 2024
-        </div>
-        <div class="periodical">
-          
-        </div>
-
-          <!-- Links/Buttons -->
-          <div class="links">
-            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
-          </div>
-          
-          <div class="badges">
-            <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right"></span>
-              <span class="__dimensions_badge_embed__" data-pmid="" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 6px;"></span>
-          </div>
-
-          <!-- Hidden abstract block -->
-          <div class="abstract hidden">
-            <p>In this paper, we investigate the problem of ranking with maximum agreement under noisy comparisons. The input is a collection of pairwise comparisons between the elements of a ground set derived from a hidden embedded ranking which are exposed to an external noise and so may have inconsistencies. The goal is to reconstruct the ground truth with minimum error or maximize the number of satisfied comparisons. We propose three algorithms called In-Degree, PageRank, and Hybrid for solving this problem. We analyze our algorithms under a stochastic model which is a refinement of Erdős-Rényi model and each pairwise comparison is revealed independently with probability p and each revealed comparison is reversed with probability ε(noise rate). For the In-degree algorithm, we give a theoretical bound for the error rate of the obtained ranking in comparison with the ground truth. In particular we prove that when n is the number of items and p=α\ln n /n, for some constant α, then the error rate is at most O(α^-1/3(1-ε)^2/3/(1-2ε)). We also compare the performance of our algorithms with previous known methods in several experiments with synthetic and real data.</p>
-          </div>
-        </div>
-      </div>
-</li>
-</ol>
-
-  <h2 class="year">2023</h2>
-  <ol class="bibliography">
-<li>
-<!-- _layouts/bib.html -->
-      <div class="row">
-        <div class="col-sm-2 preview">
+      <div class="row" data-tags="first, evaluation">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">NeurIPS 2023</abbr></div>
 <figure>
 
   <picture>
@@ -376,7 +1042,7 @@
     
 
     <!-- Fallback to the original file -->
-    <img src="/assets/img/publication_preview/evaluation.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="evaluation.png" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+    <img src="/assets/img/publication_preview/evaluation.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="evaluation.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
 
   </picture>
 
@@ -416,8 +1082,6 @@
           </div>
           
           <div class="badges">
-            <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right"></span>
-              <span class="__dimensions_badge_embed__" data-pmid="" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 6px;"></span>
           </div>
 
           <!-- Hidden abstract block -->
@@ -439,8 +1103,9 @@
 </li>
 <li>
 <!-- _layouts/bib.html -->
-      <div class="row">
-        <div class="col-sm-2 preview">
+      <div class="row" data-tags="guidance">
+        <div class="col-sm-3 preview">
+<div class="abbr"><abbr class="badge">Artif Intell Rev</abbr></div>
 <figure>
 
   <picture>
@@ -451,7 +1116,7 @@
     
 
     <!-- Fallback to the original file -->
-    <img src="/assets/img/publication_preview/game-of-gans.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="game-of-gans.png" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+    <img src="/assets/img/publication_preview/game-of-gans.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="game-of-gans.png" data-zoomable="" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
 
   </picture>
 
@@ -500,13 +1165,11 @@
           </div>
           
           <div class="badges">
-            <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right" data-doi="10.1007/s10462-023-10395-6"></span>
-              <span class="__dimensions_badge_embed__" data-doi="10.1007/s10462-023-10395-6" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 6px;"></span>
           </div>
 
           <!-- Hidden abstract block -->
           <div class="abstract hidden">
-            <p>Generative Adversarial Networks (GANs) have recently attracted considerable attention in the AI community due to their ability to generate high-quality data of significant statistical resemblance to real data. Fundamentally, GAN is a game between two neural networks trained in an adversarial manner to reach a zero-sum Nash equilibrium profile. Despite the improvement accomplished in GANs in the last few years, several issues remain to be solved. This paper reviews the literature on the game-theoretic aspects of GANs and addresses how game theory models can address specific challenges of generative models and improve the GAN’s performance. We first present some preliminaries, including the basic GAN model and some game theory background. We then present a taxonomy to classify state-of-the-art solutions into three main categories: modified game models, modified architectures, and modified learning methods. The classification is based on modifications made to the basic GAN model by proposed game-theoretic approaches in the literature. We then explore the objectives of each category and discuss recent works in each class. Finally, we discuss the remaining challenges in this field and present future research directions.</p>
+            <p>Generative Adversarial Networks (GANs) have recently attracted considerable attention in the AI community due to their ability to generate high-quality data of significant statistical resemblance to real data. Fundamentally, GAN is a game between two neural networks trained in an adversarial manner to reach a zero-sum Nash equilibrium profile. Despite the improvement accomplished in GANs in the last few years, several issues remain to be solved. This paper reviews the literature on the game-theoretic aspects of GANs and addresses how game theory models can address specific challenges of generative models and improve the GAN’s performance. We first present some preliminaries, including the basic GAN model and some game theory background. We then present a taxonomy to classify state-of-the-art solutions into three main categories: modified game models, modified architectures, and modified learning methods. The classification is based on modifications made to the basic GAN model by proposed game-theoretic approaches in the literature. We then explore the objectives of each category and discuss recent works in each class. Finally, we discuss the remaining challenges in this field and present future research directions.</p>
           </div>
 <!-- Hidden bibtex block -->
           <div class="bibtex hidden">
@@ -526,97 +1189,69 @@
       </div>
 </li>
 </ol>
-
-  <h2 class="year">2021</h2>
-  <ol class="bibliography"><li>
-<!-- _layouts/bib.html -->
-      <div class="row">
-        <div class="col-sm-2 preview">
-<figure>
-
-  <picture>
-    
-    <source class="responsive-img-srcset" media="(max-width: 480px)" srcset="/assets/img/publication_preview/game-of-gans-480.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 800px)" srcset="/assets/img/publication_preview/game-of-gans-800.webp"></source>
-    <source class="responsive-img-srcset" media="(max-width: 1400px)" srcset="/assets/img/publication_preview/game-of-gans-1400.webp"></source>
-    
-
-    <!-- Fallback to the original file -->
-    <img src="/assets/img/publication_preview/game-of-gans.png" class="preview z-depth-1 rounded" width="auto" height="auto" alt="game-of-gans.png" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
-
-  </picture>
-
-</figure>
-</div>
-
-        <!-- Entry bib key -->
-        <div id="MohebbiMoghaddamArXiv2021" class="col-sm-8">
-        <!-- Title -->
-        <div class="title">Game of GANs: Game Theoretical Models for Generative Adversarial Networks</div>
-        <!-- Author -->
-        <div class="author">
-        
-
-        Monireh Mohebbi Moghadam, Bahar Boroumand*, <em><b>Mohammad Jalali*</b></em>, and
-          <span class="more-authors" title="click to view 3 more authors" onclick="
-                var element = $(this);
-                element.attr('title', '');
-                var more_authors_text = element.text() == '3 more authors' ? 'Arman Zareian*, Alireza Daei Javad, Mohammad Hossein Manshaei' : '3 more authors';
-                var cursorPosition = 0;
-                var textAdder = setInterval(function(){
-                  element.text(more_authors_text.substring(0, cursorPosition + 1));
-                  if (++cursorPosition == more_authors_text.length){
-                    clearInterval(textAdder);
-                  }
-              }, '10');
-              ">3 more authors</span>
-</div>
-
-        <!-- Journal/Book title and date -->
-        
-        
-        <div class="periodical">
-          <em>arXiv preprint arXiv:2106.06976</em>, Feb 2021
-        </div>
-        <div class="periodical">
-          
-        </div>
-
-          <!-- Links/Buttons -->
-          <div class="links">
-            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
-            <a href="http://arxiv.org/abs/2106.06976" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a>
-            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
-            <a href="https://arxiv.org/pdf/2106.06976.pdf" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">PDF</a>
-            <a href="https://arxiv.org/abs/2106.06976" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">URL</a>
-          </div>
-          
-          <div class="badges">
-            <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right" data-arxiv-id="2106.06976"></span>
-              <span class="__dimensions_badge_embed__" data-pmid="" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 6px;"></span>
-          </div>
-
-          <!-- Hidden abstract block -->
-          <div class="abstract hidden">
-            <p>Generative Adversarial Networks (GANs) have recently attracted considerable attention in the AI community due to its ability to generate high-quality data of significant statistical resemblance to real data. Fundamentally, GAN is a game between two neural networks trained in an adversarial manner to reach a zero-sum Nash equilibrium profile. Despite the improvement accomplished in GANs in the last few years, several issues remain to be solved. This paper reviews the literature on the game theoretic aspects of GANs and addresses how game theory models can address specific challenges of generative model and improve the GAN’s performance. We first present some preliminaries, including the basic GAN model and some game theory background. We then present taxonomy to classify state-of-the-art solutions into three main categories: modified game models, modified architectures, and modified learning methods. The classification is based on modifications made to the basic GAN model by proposed game-theoretic approaches in the literature. We then explore the objectives of each category and discuss recent works in each category. Finally, we discuss the remaining challenges in this field and present future research directions.</p>
-          </div>
-<!-- Hidden bibtex block -->
-          <div class="bibtex hidden">
-            <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">MohebbiMoghaddamArXiv2021</span><span class="p">,</span>
-  <span class="na">author</span> <span class="p">=</span> <span class="s">{Moghadam, Monireh Mohebbi and Boroumand*, Bahar and Jalali*, Mohammad and Zareian*, Arman and Javad, Alireza Daei and Manshaei, Mohammad Hossein}</span><span class="p">,</span>
-  <span class="na">title</span> <span class="p">=</span> <span class="s">{Game of GANs: Game Theoretical Models for Generative Adversarial Networks}</span><span class="p">,</span>
-  <span class="na">journal</span> <span class="p">=</span> <span class="s">{arXiv preprint arXiv:2106.06976}</span><span class="p">,</span>
-  <span class="na">volume</span> <span class="p">=</span> <span class="s">{abs/2106.06976}</span><span class="p">,</span>
-  <span class="na">year</span> <span class="p">=</span> <span class="s">{2021}</span><span class="p">,</span>
-  <span class="na">eprint</span> <span class="p">=</span> <span class="s">{2106.06976}</span><span class="p">,</span>
-<span class="p">}</span></code></pre></figure>
-          </div>
-        </div>
-      </div>
-</li></ol>
+  </div>
 
 
 </div>
+
+<script>
+(function() {
+  var topicBtns = Array.prototype.slice.call(document.querySelectorAll('.pub-oval-btn[data-topic]'));
+  var leadToggle = document.getElementById('pub-lead-toggle');
+  var activeTopic = 'all';
+  var firstOnly = false;
+
+  function applyFilters() {
+    var groups = document.querySelectorAll('.pub-year-group');
+
+    groups.forEach(function(group) {
+      var items = group.querySelectorAll('ol.bibliography > li');
+      var shownInGroup = 0;
+
+      items.forEach(function(li) {
+        var row = li.querySelector('.row[data-tags]');
+        var raw = row ? (row.getAttribute('data-tags') || '') : '';
+        var tags = raw.split(',').map(function(t) { return t.trim().toLowerCase(); }).filter(Boolean);
+
+        var matchTopic = (activeTopic === 'all') || (tags.indexOf(activeTopic) !== -1);
+        var matchFirst = (!firstOnly) || (tags.indexOf('first') !== -1);
+        var visible = matchTopic && matchFirst;
+
+        var wasHidden = li.style.display === 'none';
+        li.style.display = visible ? '' : 'none';
+        if (visible && wasHidden) {
+          li.classList.remove('pub-fade-in');
+          void li.offsetWidth;
+          li.classList.add('pub-fade-in');
+        }
+        if (visible) shownInGroup += 1;
+      });
+
+      group.style.display = shownInGroup > 0 ? '' : 'none';
+    });
+  }
+
+  topicBtns.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      activeTopic = btn.getAttribute('data-topic');
+      topicBtns.forEach(function(b) {
+        var isActive = (b === btn);
+        b.classList.toggle('active', isActive);
+        b.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+      applyFilters();
+    });
+  });
+
+  leadToggle.addEventListener('click', function() {
+    firstOnly = !firstOnly;
+    leadToggle.classList.toggle('active', firstOnly);
+    leadToggle.setAttribute('aria-checked', firstOnly ? 'true' : 'false');
+    applyFilters();
+  });
+})();
+</script>
+
 
           </article>
 
@@ -626,7 +1261,7 @@
 
     <!-- Footer -->    <footer class="sticky-bottom mt-5">
       <div class="container">
-        © Copyright 2025 Mohammad  Jalali. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>.
+        © Copyright 2026 Mohammad  Jalali. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>.
 
       </div>
     </footer>
@@ -651,8 +1286,6 @@
   <script defer src="/assets/js/copy_code.js" type="text/javascript"></script>
 
     
-  <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
-  <script async src="https://badge.dimensions.ai/badge.js"></script>
 
     <!-- MathJax -->
   <script type="text/javascript">
