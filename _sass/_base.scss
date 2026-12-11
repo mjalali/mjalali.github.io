@@ -534,10 +534,105 @@ footer.sticky-bottom {
   font-weight: 700;
   margin-top: 1rem;
   margin-bottom: 1.25rem;
+
+  a {
+    color: var(--global-theme-color);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
 }
 
 html[data-theme='dark'] .collab-callout {
   color: #f87171;
+}
+
+.gh-repo-card {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  border: 1px solid var(--global-divider-color);
+  background: var(--global-card-bg-color);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  text-decoration: none !important;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: var(--global-theme-color);
+    box-shadow: 0 6px 18px rgba(0, 171, 55, 0.14);
+    text-decoration: none !important;
+  }
+
+  .gh-repo-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .gh-repo-icon {
+    font-size: 1.15rem;
+    color: var(--global-text-color);
+  }
+
+  .gh-repo-title {
+    font-size: 0.98rem;
+    color: var(--global-theme-color);
+
+    .gh-repo-owner {
+      color: var(--global-text-color-light);
+      font-weight: 400;
+    }
+
+    strong {
+      color: var(--global-theme-color);
+      font-weight: 600;
+    }
+  }
+
+  .gh-repo-ext {
+    margin-left: auto;
+    font-size: 0.78rem;
+    color: var(--global-text-color-light);
+    opacity: 0.7;
+  }
+
+  .gh-repo-desc {
+    font-size: 0.87rem;
+    line-height: 1.45;
+    color: var(--global-text-color-light);
+    margin-bottom: 0.7rem;
+  }
+
+  .gh-repo-meta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.82rem;
+    color: var(--global-text-color-light);
+
+    .gh-repo-lang,
+    .gh-repo-stat {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.32rem;
+      color: var(--global-text-color-light);
+    }
+
+    .gh-lang-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--global-theme-color);
+      display: inline-block;
+    }
+  }
 }
 
 @keyframes pubFadeIn {

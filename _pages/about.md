@@ -2,6 +2,7 @@
 layout: about
 title: about
 permalink: /
+subtitle: "MPhil Graduate in CSE, CUHK &middot; Generative Models &middot; Kernel Methods &middot; Evaluation"
 meta_description: "Mohammad Jalali (贾默) — MPhil graduate in Computer Science and Engineering at The Chinese University of Hong Kong (CUHK). Research on generative models, diffusion models, LLMs, and diversity evaluation."
 
 profile:
@@ -22,8 +23,8 @@ Previously, I graduated with a double major in **Computer Engineering** and **Ap
 [Isfahan University of Technology](https://english.iut.ac.ir/). I also worked as a research assistant 
 at [CUHK](https://www.cse.cuhk.edu.hk/) and [Peking University](https://english.pku.edu.cn/), building on prior research experience with [Prof. Mohammad Hossein Manshaei](https://scholar.google.com/citations?user=33d716cAAAAJ).
 
-My research interests include but are not limited to the following areas:
-- **Machine Learning:** Generative Models (GANs, Diffusion Models, LLMs), Graph Neural Network, ML Theory
-- **Applied Mathematics:** Algorithmic Graph Theory, Game Theory, Information theory, Approximation algorithms
+My research interests include:
+- **Machine Learning:** Generative Models (Diffusion Models, LLMs), Evaluation & Diversity, Inference-Time Guidance, Representation Alignment, ML Theory
+- **Applied Mathematics:** Information Theory, Kernel Methods, Game Theory, Approximation Algorithms
 
-<p class="collab-callout">I am open to research collaborations — feel free to reach out if you are interested in my work, have any questions, or would like to collaborate.</p>
+<p class="collab-callout">I am open to research collaborations — feel free to reach out (<a href="mailto:mjalali0079@gmail.com">my email</a>) if you are interested in my work, have any questions, or would like to collaborate.</p>
