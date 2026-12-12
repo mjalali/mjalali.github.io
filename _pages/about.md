@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: "MPhil Graduate in CSE, CUHK &middot; Generative Models &middot; Kernel Methods &middot; Evaluation"
+subtitle: "MPhil Graduate in Computer Science and Engineering, CUHK"
 meta_description: "Mohammad Jalali (贾默) — MPhil graduate in Computer Science and Engineering at The Chinese University of Hong Kong (CUHK). Research on generative models, diffusion models, LLMs, and diversity evaluation."
 
 profile:
@@ -12,6 +12,7 @@ profile:
 
 news: true  # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
+service: true  # includes academic service section
 social: true  # includes social icons at the bottom of the page
 ---
 I am an MPhil graduate in Computer Science and Engineering from The Chinese University of Hong Kong (CUHK), 
